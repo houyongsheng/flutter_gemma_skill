@@ -1,5 +1,9 @@
 # Flutter Gemma Skills
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Flutter Version](https://img.shields.io/badge/Flutter-3.24-blue.svg)](https://flutter.dev)
+[![Gemma](https://img.shields.io/badge/Gemma-4-green.svg)](https://ai.google.dev/gemma)
+
 Claude Code Skills for building offline-capable AI features with Gemma 4 on-device LLM inference in Flutter applications.
 
 ## What's Included
@@ -30,7 +34,7 @@ Copy the skill directories to your Claude Code skills folder:
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/flutter_gemma_skill.git
+git clone https://github.com/houyongsheng/flutter_gemma_skill.git
 
 # Copy skills to Claude Code
 cp -r flutter_gemma_skill/flutter-gemma-scaffold ~/.claude/skills/
@@ -53,7 +57,22 @@ After installation, Claude Code will automatically use these skills when you men
 
 ## Example Projects
 
-See the `flutter-gemma-scaffold/SKILL.md` for a complete chat application example using:
+### Ready-to-Run Example App
+
+Check out the [`example/`](example/) directory for a complete Flutter app demonstrating:
+- Real-time chat with Gemma 4 streaming responses
+- Multiple AI skills (translation, summarization)
+- Riverpod 2.0 state management
+- Feature-based architecture
+
+```bash
+cd example
+flutter run
+```
+
+### Inline Examples
+
+See `flutter-gemma-scaffold/SKILL.md` for a complete chat application example:
 - Riverpod 2.0 for state management
 - Feature-based project structure
 - Streaming responses
